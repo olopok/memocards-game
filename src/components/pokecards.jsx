@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import "../styles/pokecards.css"
 
 export default function PokemonCards() {
   const [urls, setUrls] = useState([]);
@@ -42,14 +43,14 @@ export default function PokemonCards() {
 
   return cards.map((poke) => {
     return (
-      <div
+      <div className="cards"
         key={poke.id}
-        style={{ display: "flex", width: "100%", flexDirection: "row" }}
+        
       >
-        <img
+        <img className="poke-image"
           src={poke.src}
           alt="pokemon image"
-          style={{ width: "33%", scale: "50%" }}
+          
         />
         <p>{poke.name}</p>
       </div>

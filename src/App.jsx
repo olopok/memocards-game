@@ -5,7 +5,9 @@ import "./App.css";
 function App() {
   return (
     <>
-      <PokemonCards />
+      <div className="container">
+        <PokemonCards />
+      </div>
     </>
   );
 }
