@@ -5,6 +5,7 @@
     height: 180px;
     border: 2px solid blue;
     border-radius: 10%;
+    box-shadow: 5px 5px 5px lightblue;
     margin: 2em;
     padding: 1rem;
     align-items: center;
