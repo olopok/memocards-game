@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import Shuffling from "./shufflecards";
 import "../styles/pokecards.css";
 
-export default function PokemonCards() {
+export default function PokemonCards({ onCardClick }) {
   const [urls, setUrls] = useState([]);
   const [cards, setCards] = useState([]);
 
@@ -42,14 +42,19 @@ export default function PokemonCards() {
     console.log("List of cards:", cards);
   }, [urls, cards]);
 
-  const handleShuffle = () => {
+  const handleShuffle = (id) => {
     const shuffled = Shuffling(cards);
     setCards(shuffled);
+    onCardClick(id);
   };
 
   return cards.map((poke) => {
     return (
-      <div className="cards" key={poke.id} onClick={handleShuffle}>
+      <div
+        className="cards"
+        key={poke.id}
+        onClick={() => handleShuffle(poke.id)}
+      >
         <img className="poke-image" src={poke.src} alt="pokemon image" />
         <p>{poke.name}</p>
       </div>
