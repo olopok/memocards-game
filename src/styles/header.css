@@ -1,0 +1,30 @@
+.header-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+}
+
+.title {
+  font-style: italic;
+  font-size: 3rem;
+  margin-right: 2rem;
+}
+
+.description {
+  font-size: 1.5rem;
+}
+
+.scores {
+  display: flex;
+  width: 100%;
+  justify-content: space-evenly;
+  margin: 0;
+}
+
+.scores,
+span {
+  font-size: 2rem;
+}

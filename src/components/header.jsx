@@ -1,3 +1,4 @@
+import "../styles/header.css";
 export default function Header({ score, topScore }) {
   return (
     <>
@@ -8,7 +9,7 @@ export default function Header({ score, topScore }) {
           once!
         </p>
         <p className="scores">
-          Score:{score} Top score: {topScore}
+          <span> Score:{score} </span> <span>Top score: {topScore}</span>
         </p>
       </div>
     </>
